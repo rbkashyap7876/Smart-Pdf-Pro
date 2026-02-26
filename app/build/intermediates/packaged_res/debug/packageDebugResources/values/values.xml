@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr format="color" name="colorBackground"/>
+    <attr format="color" name="mateTextColor"/>
+    <color name="accent">@color/teal_200</color>
+    <color name="background">#FFF7F7F7</color>
+    <color name="black">#FF000000</color>
+    <color name="chip_color">@color/primary</color>
+    <color name="divider">#1F000000</color>
+    <color name="feature_1">#FFEF5350</color>
+    <color name="feature_2">#FFEC407A</color>
+    <color name="feature_3">#FFAB47BC</color>
+    <color name="feature_4">#FF7E57C2</color>
+    <color name="feature_5">#FF5C6BC0</color>
+    <color name="feature_6">#FF42A5F5</color>
+    <color name="feature_7">#FF29B6F6</color>
+    <color name="mate_text_dark">#FFFFFFFF</color>
+    <color name="mate_text_light">#FF000000</color>
+    <color name="primary">@color/purple_500</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="redpdf">#FF0000</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="text_primary">#DE000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">Smart Pdf Pro</string>
+    <string name="menu_cleanup">Cleanup Scan</string>
+    <string name="menu_get_details">Get PDF Details</string>
+    <string name="menu_ocr">Text Extract</string>
+    <string name="menu_read_aloud">Read Aloud</string>
+    <string name="menu_search">Smart Search</string>
+    <string name="menu_summary">Summary</string>
+    <string name="menu_translate">Translate</string>
+    <style name="AppTheme_PopupMenu" parent="Widget.AppCompat.Light.PopupMenu"/>
+    <style name="CropTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">#FF0000</item>
+        <item name="colorPrimaryDark">#000000</item>
+        <item name="colorAccent">#FF0000</item>
+    </style>
+    <style name="Theme.AIPDFReader" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">#FF0000</item>
+        <item name="colorPrimaryVariant">#CC0000</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        
+        <item name="colorSecondary">#FF0000</item>
+        <item name="colorSecondaryVariant">#CC0000</item>
+        <item name="colorOnSecondary">@android:color/black</item>
+        
+        <item name="android:statusBarColor">#000000</item>
+
+        
+        <item name="mateTextColor">@color/mate_text_light</item>
+    </style>
+    <style name="Theme.AIPDFReader.Fullscreen" parent="Theme.AIPDFReader">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+</resources>

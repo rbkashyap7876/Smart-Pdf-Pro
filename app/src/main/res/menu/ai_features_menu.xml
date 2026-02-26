@@ -1,0 +1,45 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- TOOLS HEADER -->
+    <item
+        android:id="@+id/menu_tools_header"
+        android:title="TOOLS"
+        android:enabled="false" />
+    <item
+        android:id="@+id/menu_ocr"
+        android:title="@string/menu_ocr"
+        android:icon="@drawable/ic_ocr" />
+
+    <item
+        android:id="@+id/menu_search"
+        android:title="@string/menu_search"
+        android:icon="@drawable/ic_search" />
+
+    <item
+        android:id="@+id/menu_summary"
+        android:title="@string/menu_summary"
+        android:icon="@drawable/ic_summary" />
+
+
+    <!-- READING HEADER -->
+    <item
+        android:id="@+id/menu_reading_header"
+        android:title="READING &amp; TRANSLATION"
+        android:enabled="false" />
+
+    <item
+        android:id="@+id/menu_read_aloud"
+        android:title="@string/menu_read_aloud"
+        android:icon="@drawable/ic_voice" />
+
+    <item
+        android:id="@+id/menu_translate"
+        android:title="@string/menu_translate"
+        android:icon="@drawable/ic_translate" />
+
+    <item
+        android:id="@+id/menu_get_details"
+        android:title="@string/menu_get_details"
+        android:icon="@drawable/ic_info" />
+
+</menu>

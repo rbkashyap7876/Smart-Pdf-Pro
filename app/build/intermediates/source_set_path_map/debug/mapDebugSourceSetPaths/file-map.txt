@@ -1,0 +1,50 @@
+com.aipdfreader.app-core-1.9.0-0 C:\Users\DELL\.gradle\caches\8.13\transforms\00eeb73d329f60914ee7cf1a9183d8d3\transformed\core-1.9.0\res
+com.aipdfreader.app-jetified-emoji2-views-helper-1.2.0-1 C:\Users\DELL\.gradle\caches\8.13\transforms\07fcdfe7d553d9485c72b377ed9853b3\transformed\jetified-emoji2-views-helper-1.2.0\res
+com.aipdfreader.app-jetified-lifecycle-runtime-ktx-2.6.1-2 C:\Users\DELL\.gradle\caches\8.13\transforms\0971f26978037b6c92319071ea8a4c61\transformed\jetified-lifecycle-runtime-ktx-2.6.1\res
+com.aipdfreader.app-transition-1.2.0-3 C:\Users\DELL\.gradle\caches\8.13\transforms\0e58a60be73f68d476731c530be244e5\transformed\transition-1.2.0\res
+com.aipdfreader.app-jetified-savedstate-1.2.1-4 C:\Users\DELL\.gradle\caches\8.13\transforms\3427b18a43a70d4c386cdf74a70b1447\transformed\jetified-savedstate-1.2.1\res
+com.aipdfreader.app-lifecycle-runtime-2.6.1-5 C:\Users\DELL\.gradle\caches\8.13\transforms\3915c8e4a54f1361a4b50ccbe6389f80\transformed\lifecycle-runtime-2.6.1\res
+com.aipdfreader.app-jetified-viewpager2-1.0.0-6 C:\Users\DELL\.gradle\caches\8.13\transforms\3ee5bfccd1354125e44d3f4318e454e3\transformed\jetified-viewpager2-1.0.0\res
+com.aipdfreader.app-lifecycle-livedata-core-2.6.1-7 C:\Users\DELL\.gradle\caches\8.13\transforms\512dddabe1408ac23a6c65891cc89f5a\transformed\lifecycle-livedata-core-2.6.1\res
+com.aipdfreader.app-jetified-core-ktx-1.9.0-8 C:\Users\DELL\.gradle\caches\8.13\transforms\54e49dcc46116ffb12528647f78cfe20\transformed\jetified-core-ktx-1.9.0\res
+com.aipdfreader.app-material-1.11.0-9 C:\Users\DELL\.gradle\caches\8.13\transforms\599a5935c2166e8e0b398a0aed9a2d82\transformed\material-1.11.0\res
+com.aipdfreader.app-jetified-play-services-base-18.1.0-10 C:\Users\DELL\.gradle\caches\8.13\transforms\600e89147b3cc24887c010186ccd5507\transformed\jetified-play-services-base-18.1.0\res
+com.aipdfreader.app-jetified-startup-runtime-1.1.1-11 C:\Users\DELL\.gradle\caches\8.13\transforms\67b5f746dc5ca3f37a0531f2211c36b4\transformed\jetified-startup-runtime-1.1.1\res
+com.aipdfreader.app-jetified-appcompat-resources-1.6.1-12 C:\Users\DELL\.gradle\caches\8.13\transforms\7011d89884e6a3063a6ce55edd9f882f\transformed\jetified-appcompat-resources-1.6.1\res
+com.aipdfreader.app-jetified-annotation-experimental-1.3.0-13 C:\Users\DELL\.gradle\caches\8.13\transforms\76d61942979747a03778cc8f6ce979ac\transformed\jetified-annotation-experimental-1.3.0\res
+com.aipdfreader.app-drawerlayout-1.1.1-14 C:\Users\DELL\.gradle\caches\8.13\transforms\7b24e1314228ef9a88fc29a881a5d97a\transformed\drawerlayout-1.1.1\res
+com.aipdfreader.app-constraintlayout-2.1.4-15 C:\Users\DELL\.gradle\caches\8.13\transforms\7eb027e7305127024cd5dad21ffe3a42\transformed\constraintlayout-2.1.4\res
+com.aipdfreader.app-jetified-activity-ktx-1.8.0-16 C:\Users\DELL\.gradle\caches\8.13\transforms\8a13f9cc515fadbb73ec321b083dc423\transformed\jetified-activity-ktx-1.8.0\res
+com.aipdfreader.app-lifecycle-viewmodel-2.6.1-17 C:\Users\DELL\.gradle\caches\8.13\transforms\8f99eca147a811c8455705bf51a8554e\transformed\lifecycle-viewmodel-2.6.1\res
+com.aipdfreader.app-appcompat-1.6.1-18 C:\Users\DELL\.gradle\caches\8.13\transforms\9751129cf9a082d51cb0234e0f752002\transformed\appcompat-1.6.1\res
+com.aipdfreader.app-jetified-lifecycle-process-2.6.1-19 C:\Users\DELL\.gradle\caches\8.13\transforms\9847b446801a5990c766dd1de70e77c0\transformed\jetified-lifecycle-process-2.6.1\res
+com.aipdfreader.app-core-runtime-2.2.0-20 C:\Users\DELL\.gradle\caches\8.13\transforms\a04584770a49cc02449dadedd502c584\transformed\core-runtime-2.2.0\res
+com.aipdfreader.app-jetified-ads-adservices-1.0.0-beta05-21 C:\Users\DELL\.gradle\caches\8.13\transforms\a62b6319dab7ea3a95ac04be23d06d14\transformed\jetified-ads-adservices-1.0.0-beta05\res
+com.aipdfreader.app-work-runtime-2.7.0-22 C:\Users\DELL\.gradle\caches\8.13\transforms\b82ebb42d9034c6936f626b5ee647310\transformed\work-runtime-2.7.0\res
+com.aipdfreader.app-cardview-1.0.0-23 C:\Users\DELL\.gradle\caches\8.13\transforms\b8b6d42c6730402ebe1ed69b252eb7e4\transformed\cardview-1.0.0\res
+com.aipdfreader.app-jetified-android-pdf-viewer-3.2.0-beta.3-24 C:\Users\DELL\.gradle\caches\8.13\transforms\bfd29be8d03f5cbc783f2e50e6fd9a54\transformed\jetified-android-pdf-viewer-3.2.0-beta.3\res
+com.aipdfreader.app-jetified-play-services-ads-23.0.0-25 C:\Users\DELL\.gradle\caches\8.13\transforms\c5fbdcfb5b71f4cd5bb3d37e28b58e9e\transformed\jetified-play-services-ads-23.0.0\res
+com.aipdfreader.app-jetified-savedstate-ktx-1.2.1-26 C:\Users\DELL\.gradle\caches\8.13\transforms\c78cd786b80d87fae132314526220156\transformed\jetified-savedstate-ktx-1.2.1\res
+com.aipdfreader.app-browser-1.4.0-27 C:\Users\DELL\.gradle\caches\8.13\transforms\c83e4407f37049df50e93252df72656d\transformed\browser-1.4.0\res
+com.aipdfreader.app-jetified-lifecycle-viewmodel-savedstate-2.6.1-28 C:\Users\DELL\.gradle\caches\8.13\transforms\ca2fbd0cdb548ba42b2987cfe6b62fd5\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.1\res
+com.aipdfreader.app-coordinatorlayout-1.2.0-29 C:\Users\DELL\.gradle\caches\8.13\transforms\d2a1a10fc61d119ab4de67d6c729849a\transformed\coordinatorlayout-1.2.0\res
+com.aipdfreader.app-jetified-activity-1.8.0-30 C:\Users\DELL\.gradle\caches\8.13\transforms\d33c0b828e9bd8b2f7b95a2b7615a282\transformed\jetified-activity-1.8.0\res
+com.aipdfreader.app-jetified-play-services-basement-18.2.0-31 C:\Users\DELL\.gradle\caches\8.13\transforms\dba7692c720054c40c85de86069390cd\transformed\jetified-play-services-basement-18.2.0\res
+com.aipdfreader.app-fragment-1.3.6-32 C:\Users\DELL\.gradle\caches\8.13\transforms\de1402ef7b077b76eca13e0e49313b39\transformed\fragment-1.3.6\res
+com.aipdfreader.app-jetified-ads-adservices-java-1.0.0-beta05-33 C:\Users\DELL\.gradle\caches\8.13\transforms\e1ee16cd3c4cca632be481a010f5bd26\transformed\jetified-ads-adservices-java-1.0.0-beta05\res
+com.aipdfreader.app-jetified-emoji2-1.2.0-34 C:\Users\DELL\.gradle\caches\8.13\transforms\e6824132ad21a51f5bd68e19997dca65\transformed\jetified-emoji2-1.2.0\res
+com.aipdfreader.app-recyclerview-1.1.0-35 C:\Users\DELL\.gradle\caches\8.13\transforms\ebd2aa0318f345c7d6dfc3a69afbf193\transformed\recyclerview-1.1.0\res
+com.aipdfreader.app-jetified-play-services-ads-lite-23.0.0-36 C:\Users\DELL\.gradle\caches\8.13\transforms\ee95869625511919b32e51650197cf34\transformed\jetified-play-services-ads-lite-23.0.0\res
+com.aipdfreader.app-jetified-lifecycle-viewmodel-ktx-2.6.1-37 C:\Users\DELL\.gradle\caches\8.13\transforms\f0e6bcfa19c774f1fd0bda69a3e1ed08\transformed\jetified-lifecycle-viewmodel-ktx-2.6.1\res
+com.aipdfreader.app-lifecycle-livedata-2.6.1-38 C:\Users\DELL\.gradle\caches\8.13\transforms\f2d682b0e7bce19733757aa5323cb56a\transformed\lifecycle-livedata-2.6.1\res
+com.aipdfreader.app-jetified-profileinstaller-1.3.0-39 C:\Users\DELL\.gradle\caches\8.13\transforms\f31e9d1da53ef96c37d73819271a7b63\transformed\jetified-profileinstaller-1.3.0\res
+com.aipdfreader.app-jetified-lifecycle-service-2.6.1-40 C:\Users\DELL\.gradle\caches\8.13\transforms\f41580d43b9fcb6f35e8807852eba51c\transformed\jetified-lifecycle-service-2.6.1\res
+com.aipdfreader.app-jetified-Android-Image-Cropper-4.5.0-41 C:\Users\DELL\.gradle\caches\8.13\transforms\fe1e6af3dde3956f5f3d33f8288e0def\transformed\jetified-Android-Image-Cropper-4.5.0\res
+com.aipdfreader.app-pngs-42 C:\my Projects\smart pdf pro\smart pdf pro\Smart Pdf Pro\app\build\generated\res\pngs\debug
+com.aipdfreader.app-resValues-43 C:\my Projects\smart pdf pro\smart pdf pro\Smart Pdf Pro\app\build\generated\res\resValues\debug
+com.aipdfreader.app-updated_navigation_xml-44 C:\my Projects\smart pdf pro\smart pdf pro\Smart Pdf Pro\app\build\generated\updated_navigation_xml\debug
+com.aipdfreader.app-packageDebugResources-45 C:\my Projects\smart pdf pro\smart pdf pro\Smart Pdf Pro\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.aipdfreader.app-packageDebugResources-46 C:\my Projects\smart pdf pro\smart pdf pro\Smart Pdf Pro\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.aipdfreader.app-debug-47 C:\my Projects\smart pdf pro\smart pdf pro\Smart Pdf Pro\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.aipdfreader.app-debug-48 C:\my Projects\smart pdf pro\smart pdf pro\Smart Pdf Pro\app\src\debug\res
+com.aipdfreader.app-main-49 C:\my Projects\smart pdf pro\smart pdf pro\Smart Pdf Pro\app\src\main\res

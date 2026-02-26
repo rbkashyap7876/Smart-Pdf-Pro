@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#121212">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#1A1A1A"
+        app:title="Terms &amp; License"
+        app:titleTextColor="@android:color/white" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#BDBDBD"
+            android:textSize="14sp"
+            android:text="Terms of Service and License Information\n\n1. Acceptance of Terms\nBy using Smart PDF Pro, you agree to these terms.\n\n2. License\nThis app is licensed to you for personal, non-commercial use.\n\n3. Privacy\nWe respect your privacy. All PDF processing is done locally on your device.\n\n4. AI Features\nAI features use on-device machine learning models for text recognition and analysis.\n\n5. Third-Party Libraries\nThis app uses various open-source libraries including iText7, MuPDF, and ML Kit." />
+
+    </ScrollView>
+
+</LinearLayout>

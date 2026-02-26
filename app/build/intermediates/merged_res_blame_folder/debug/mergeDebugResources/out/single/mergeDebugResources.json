@@ -1,0 +1,286 @@
+[
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\anim_fade_slide_in.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\anim\\fade_slide_in.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_ic_filter.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\ic_filter.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_bottom_nav_background.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\bottom_nav_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_ic_delete_pages.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\ic_delete_pages.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\menu_pdf_item_menu.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\menu\\pdf_item_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_ic_resizer.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\ic_resizer.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\layout_activity_sign_pdf.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\layout\\activity_sign_pdf.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_panel_background.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\panel_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_ic_menu.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\ic_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\anim_fade_slide_out.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\anim\\fade_slide_out.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_ic_pdf_file.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\ic_pdf_file.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\layout_dialog_signature_pad.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\layout\\dialog_signature_pad.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_ic_search.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\ic_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\mipmap_ic_launcher.png.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\mipmap\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_badge_background.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\badge_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_ic_translate.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\ic_translate.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\mipmap_ic_laumcher.png.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\mipmap\\ic_laumcher.png"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\layout_item_pdf_page.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\layout\\item_pdf_page.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_ic_merge.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\ic_merge.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_ic_tools.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\ic_tools.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_ic_lock.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\ic_lock.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_ic_info.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\ic_info.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_ic_voice.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\ic_voice.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_splash.png.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\splash.png"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_ic_tag.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\ic_tag.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\layout_list_item_pdf.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\layout\\list_item_pdf.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_round_background.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\round_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\layout_dialog_select_pdfs.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\layout\\dialog_select_pdfs.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_ic_more_vert.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\ic_more_vert.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\layout_list_item_select_pdf.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\layout\\list_item_select_pdf.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_india.png.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\india.png"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_ic_add.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\ic_add.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\mipmap_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\mipmap\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_ic_close.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\ic_close.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_ic_cleanup.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\ic_cleanup.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\layout_activity_extract_pages.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\layout\\activity_extract_pages.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_ic_home.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\ic_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_ic_pdf.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\ic_pdf.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\layout_activity_tools.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\layout\\activity_tools.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\anim_splash_animation.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\anim\\splash_animation.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_ic_fullscreen_exit.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\ic_fullscreen_exit.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\layout_dialog_result.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\layout\\dialog_result.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\color_nav_item_color.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\color\\nav_item_color.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\menu_ai_features_menu.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\menu\\ai_features_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\layout_activity_terms_license.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\layout\\activity_terms_license.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\menu_main_menu.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\menu\\main_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\layout_fragment_tools.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\layout\\fragment_tools.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_ic_sign.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\ic_sign.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_ic_fullscreen.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\ic_fullscreen.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_border_background.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\border_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\anim_logo_animation.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\anim\\logo_animation.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\layout_activity_pdf_files.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\layout\\activity_pdf_files.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_ic_extract.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\ic_extract.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_ic_compress.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\ic_compress.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\layout_fragment_home.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\layout_dialog_extract_pages.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\layout\\dialog_extract_pages.xml"
+    },
+    {
+        "merged": "com.aipdfreader.app-debug-46:/layout_fragment_tools.xml.flat",
+        "source": "com.aipdfreader.app-main-48:/layout/fragment_tools.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\layout_activity_pdf_view.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\layout\\activity_pdf_view.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_ic_summary.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\ic_summary.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_dialog_background.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\dialog_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_ic_ocr.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\ic_ocr.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_ic_unlock.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\ic_unlock.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_pdf_icon_background.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\pdf_icon_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\layout_dialog_create_pdf.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\layout\\dialog_create_pdf.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_ic_split.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\ic_split.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-debug-46:\\drawable_popup_menu_background.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\drawable\\popup_menu_background.xml"
+    }
+]

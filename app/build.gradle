@@ -1,0 +1,71 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.aipdfreader.app'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId "com.aipdfreader.app"
+        minSdk 24
+        targetSdk 36
+        versionCode 1
+        versionName "1.1"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            signingConfig signingConfigs.debug
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    buildFeatures {
+        viewBinding true
+    }
+}
+
+dependencies {
+    // AndroidX Core
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    implementation 'androidx.coordinatorlayout:coordinatorlayout:1.2.0'
+    implementation 'com.itextpdf:itext7-core:7.2.5'
+    // Material Design
+    implementation 'com.google.android.material:material:1.11.0'
+    implementation 'androidx.cardview:cardview:1.0.0'
+    implementation 'org.slf4j:slf4j-simple:1.7.36'
+
+    // ML Kit for OCR
+    implementation 'com.google.mlkit:text-recognition:16.0.0'
+
+    // PDF Rendering
+    implementation 'com.github.mhiew:android-pdf-viewer:3.2.0-beta.3'
+    
+    // MuPDF Fitz for PDF Compression
+    implementation 'com.artifex.mupdf:fitz:1.24.4'
+
+    // Image Cropper
+    implementation 'com.github.CanHub:Android-Image-Cropper:4.5.0'
+
+    // Google Mobile Ads
+    implementation 'com.google.android.gms:play-services-ads:23.0.0'
+
+    // BouncyCastle for PDF Encryption Support (AES-256)
+    implementation 'org.bouncycastle:bcprov-jdk15on:1.70'
+    implementation 'org.bouncycastle:bcpkix-jdk15on:1.70'
+
+    // Testing
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.5'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.1'
+}

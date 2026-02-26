@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="redpdf">#FF0000</color>
+    <!-- Added from error fixing -->
+    <color name="surface">#FFFFFFFF</color>
+    <color name="divider">#1F000000</color>
+    <color name="background">#FFF7F7F7</color>
+    <color name="primary">@color/purple_500</color>
+    <color name="accent">@color/teal_200</color>
+    <color name="text_primary">#DE000000</color>
+    <color name="feature_1">#FFEF5350</color>
+    <color name="feature_2">#FFEC407A</color>
+    <color name="feature_3">#FFAB47BC</color>
+    <color name="feature_4">#FF7E57C2</color>
+    <color name="feature_5">#FF5C6BC0</color>
+    <color name="feature_6">#FF42A5F5</color>
+    <color name="feature_7">#FF29B6F6</color>
+
+    <!-- Added for chip color -->
+    <color name="chip_color">@color/primary</color>
+
+    <color name="mate_text_light">#FF000000</color>
+    <color name="mate_text_dark">#FFFFFFFF</color>
+</resources>

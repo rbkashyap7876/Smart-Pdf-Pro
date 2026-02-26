@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Smart Pdf Pro</string>
+    <string name="menu_summary">Summary</string>
+    <string name="menu_ocr">Text Extract</string>
+    <string name="menu_search">Smart Search</string>
+    <string name="menu_read_aloud">Read Aloud</string>
+    <string name="menu_translate">Translate</string>
+    <string name="menu_cleanup">Cleanup Scan</string>
+    <string name="menu_get_details">Get PDF Details</string>
+</resources>

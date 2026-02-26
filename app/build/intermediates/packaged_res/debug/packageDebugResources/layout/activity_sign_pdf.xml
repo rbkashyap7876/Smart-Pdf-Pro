@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            app:title="Sign PDF"
+            app:titleTextColor="@android:color/white" />
+
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <!-- PDF View container -->
+        <FrameLayout
+            android:id="@+id/pdfContainer"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_above="@+id/controlsLayout">
+
+            <com.github.barteksc.pdfviewer.PDFView
+                android:id="@+id/pdfView"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+
+            <!-- Active Overlay Container -->
+            <!-- Increased padding to 20dp to ensure resizer (centered on corner) is not clipped -->
+            <RelativeLayout
+                android:id="@+id/rlOverlayContainer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                android:clipChildren="false"
+                android:clipToPadding="false"
+                android:padding="20dp">
+
+                <!-- Signature Overlay -->
+                <ImageView
+                    android:id="@+id/ivSignatureOverlay"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:adjustViewBounds="true"
+                    android:minWidth="50dp"
+                    android:minHeight="30dp"
+                    android:background="@drawable/border_background"
+                    android:padding="4dp"
+                    android:scaleType="fitCenter" />
+
+                <!-- Text Signature Overlay -->
+                <TextView
+                    android:id="@+id/tvTextSignatureOverlay"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:visibility="gone"
+                    android:padding="6dp"
+                    android:background="@drawable/border_background"
+                    android:textColor="@android:color/black"
+                    android:textSize="24sp"
+                    android:text="Your Signature" />
+
+                <!-- Resizer Handle -->
+                <ImageView
+                    android:id="@+id/ivResizer"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:layout_alignBottom="@id/ivSignatureOverlay"
+                    android:layout_alignEnd="@id/ivSignatureOverlay"
+                    android:padding="4dp"
+                    android:src="@drawable/ic_resizer"
+                    android:layout_marginBottom="-15dp"
+                    android:layout_marginEnd="-15dp"
+                    android:background="@android:color/transparent"
+                    android:clickable="true"
+                    android:focusable="true" />
+            </RelativeLayout>
+        </FrameLayout>
+
+        <!-- Tool Selection / Controls -->
+        <LinearLayout
+            android:id="@+id/controlsLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:orientation="vertical"
+            android:background="#1A1A1A"
+            android:padding="8dp">
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <Button
+                        android:id="@+id/btnDrawSign"
+                        style="@style/Widget.MaterialComponents.Button.TextButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Draw"
+                        android:textColor="#FF0000" />
+
+                    <Button
+                        android:id="@+id/btnAddText"
+                        style="@style/Widget.MaterialComponents.Button.TextButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Text"
+                        android:textColor="#FF0000" />
+
+                    <Button
+                        android:id="@+id/btnAddImage"
+                        style="@style/Widget.MaterialComponents.Button.TextButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Image"
+                        android:textColor="#FF0000" />
+
+                    <Button
+                        android:id="@+id/btnRotate"
+                        style="@style/Widget.MaterialComponents.Button.TextButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Rotate"
+                        android:textColor="#FF0000" />
+
+                    <Button
+                        android:id="@+id/btnChangeColor"
+                        style="@style/Widget.MaterialComponents.Button.TextButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Color"
+                        android:textColor="#FF0000" />
+
+                    <Button
+                        android:id="@+id/btnToggleBold"
+                        style="@style/Widget.MaterialComponents.Button.TextButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Bold"
+                        android:textColor="#FF0000" />
+
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <Button
+                android:id="@+id/btnSaveSign"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Save Signed PDF"
+                android:backgroundTint="#FF0000"
+                android:textColor="@android:color/white" />
+
+        </LinearLayout>
+
+    </RelativeLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

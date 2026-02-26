@@ -1,0 +1,78 @@
+[
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-mergeDebugResources-45:\\layout\\activity_terms_license.xml",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\layout\\activity_terms_license.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-mergeDebugResources-45:\\layout\\activity_extract_pages.xml",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\layout\\activity_extract_pages.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-mergeDebugResources-45:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-mergeDebugResources-45:\\layout\\list_item_pdf.xml",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\layout\\list_item_pdf.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-mergeDebugResources-45:\\layout\\activity_splash.xml",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-mergeDebugResources-45:\\layout\\dialog_result.xml",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\layout\\dialog_result.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-mergeDebugResources-45:\\layout\\list_item_select_pdf.xml",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\layout\\list_item_select_pdf.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-mergeDebugResources-45:\\layout\\dialog_extract_pages.xml",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\layout\\dialog_extract_pages.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-mergeDebugResources-45:\\layout\\fragment_tools.xml",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\layout\\fragment_tools.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-mergeDebugResources-45:\\layout\\activity_tools.xml",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\layout\\activity_tools.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-mergeDebugResources-45:\\layout\\fragment_home.xml",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-mergeDebugResources-45:\\layout\\activity_pdf_view.xml",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\layout\\activity_pdf_view.xml"
+    },
+    {
+        "merged": "com.aipdfreader.app-mergeDebugResources-45:/layout/fragment_tools.xml",
+        "source": "com.aipdfreader.app-main-48:/layout/fragment_tools.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-mergeDebugResources-45:\\layout\\item_pdf_page.xml",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\layout\\item_pdf_page.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-mergeDebugResources-45:\\layout\\dialog_signature_pad.xml",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\layout\\dialog_signature_pad.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-mergeDebugResources-45:\\layout\\activity_pdf_files.xml",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\layout\\activity_pdf_files.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-mergeDebugResources-45:\\layout\\dialog_create_pdf.xml",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\layout\\dialog_create_pdf.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-mergeDebugResources-45:\\layout\\dialog_select_pdfs.xml",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\layout\\dialog_select_pdfs.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-mergeDebugResources-45:\\layout\\activity_sign_pdf.xml",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.aipdfreader.app-main-48:\\layout\\activity_sign_pdf.xml"
+    }
+]
